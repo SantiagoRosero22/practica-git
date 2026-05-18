@@ -6,3 +6,5 @@
 =======
 "Cambio desde feature/conflicto" 
 >>>>>>> feature/conflicto
+
+"Cambio desde git"
